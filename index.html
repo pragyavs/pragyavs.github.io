@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pragya Singh — Backend Engineer & Writer</title>
+  <meta name="description" content="Pragya Singh is a backend software engineer in Bengaluru working with Node.js, AWS and Java. She also writes about backend engineering." />
+  <meta property="og:title" content="Pragya Singh — Backend Engineer & Writer" />
+  <meta property="og:description" content="Node.js · AWS · Java. Building APIs and event-driven systems, and writing about them." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="brand-dot"></span>pragya<span class="muted">.singh</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow mono">Hi, I'm</p>
+      <h1>Pragya Singh</h1>
+      <p class="role">Backend Software Engineer <span class="muted">· Node.js · AWS · Java</span></p>
+      <p class="lede">
+        I build the APIs and event-driven systems behind products used by millions of people.
+        Based in Bengaluru, currently at <strong>Cricbuzz</strong>. I also write about
+        backend engineering and what I learn along the way.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#writing">Read my blog <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <div class="socials mono">
+        <a id="githubLink" href="https://github.com/pragyavs" target="_blank" rel="noopener">GitHub ↗</a>
+        <a id="linkedinLink" href="https://www.linkedin.com/in/pragya-singh-285bb5178/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a id="twitterLink" href="https://twitter.com/singh__pragya" target="_blank" rel="noopener">Twitter ↗</a>
+        <a id="blogLink" href="https://pragyavs.blogspot.com/" target="_blank" rel="noopener">Blog ↗</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">/01 · about</p>
+        <h2>A bit about me</h2>
+      </div>
+      <div class="about">
+        <div class="about-text">
+          <p>
+            I'm a backend engineer with five years of experience designing REST APIs and
+            event-driven microservices on AWS. I enjoy data modeling across SQL and NoSQL,
+            distributed systems, and the unglamorous work that keeps production calm:
+            tests, monitoring and clear code reviews.
+          </p>
+          <p>
+            At <strong>Cricbuzz</strong> I work on live-score and news APIs, plus subscription billing
+            and premium-content access. Before that, at <strong>Quinnox</strong>, I built
+            cloud-native services for Waste Management and mentored junior developers.
+          </p>
+          <p>
+            I write to understand things better, and to leave notes for the next engineer who
+            hits the same problem.
+          </p>
+        </div>
+        <ul class="facts-card">
+          <li><span class="mono muted">location</span><span>Bengaluru, India</span></li>
+          <li><span class="mono muted">now</span><span>Software Engineer, Cricbuzz</span></li>
+          <li><span class="mono muted">focus</span><span>APIs, microservices, data modeling</span></li>
+          <li><span class="mono muted">education</span><span>B.E. Computer Science, AMC Engineering College</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">/02 · experience</p>
+        <h2>Where I've worked</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="job">
+          <div class="job-meta mono">
+            <span class="pill pill-live">current</span>
+            <span>Feb 2025 – Present</span>
+          </div>
+          <div class="job-body">
+            <h3>Software Engineer · <span class="accent">Cricbuzz</span></h3>
+            <p class="muted">Bengaluru, India</p>
+            <ul>
+              <li>Redesigned the live-score retrieval and transformation pipeline for multi-format matches, <strong>cutting API response time by 30%</strong> during peak traffic and lowering load on the primary database.</li>
+              <li>Wrote and optimized MySQL queries for live and historical match data; built reusable scoring utilities that removed duplicate logic across match-type handlers.</li>
+              <li>Designed cricket news REST APIs with optimized query patterns, <strong>reducing average query time by 25%</strong> and standardizing raw CMS data into a frontend-ready schema used across multiple client surfaces.</li>
+              <li>Built the end-to-end <strong>Zoho Billing</strong> integration: plans, checkout, upgrades, cancellations, webhooks, location-based pricing and coupons, with subscription data in MySQL synced via webhooks.</li>
+              <li>Integrated <strong>Adobe Pass MVPD</strong> authentication for entitlement-based access to premium content, with login/logout lifecycle and secure token and session management.</li>
+              <li>Built commentary-page shortcut management (database-backed edit/delete) with a session-scoped client-side override for live commentators.</li>
+              <li>Wrote Jest unit tests for all APIs and services I built; tracked work in Jira sprints and coordinated releases and production issues on Slack.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-meta mono">
+            <span>Aug 2021 – Jan 2025</span>
+          </div>
+          <div class="job-body">
+            <h3>Consultant, Backend Developer · <span class="accent">Quinnox</span></h3>
+            <p class="muted">Client: Waste Management (WM)</p>
+            <ul>
+              <li>Designed and developed Node.js microservices on AWS using event-driven architecture (SNS, SQS, Lambda, CloudWatch) for better decoupling, scalability, fault tolerance and asynchronous reliability.</li>
+              <li>Redesigned the DynamoDB data model and partition keys for a table handling millions of read/write operations, <strong>eliminating hot partitions</strong>.</li>
+              <li><strong>Reduced AWS infrastructure cost by 20%</strong> through workload-based EC2 Auto Scaling while maintaining availability during peak traffic.</li>
+              <li>Built secure image-upload APIs with S3 pre-signed URLs for direct client uploads, reducing backend compute overhead and improving upload performance.</li>
+              <li>Built data transformation pipelines that validate structured and semi-structured data before persistence, improving consistency across downstream systems.</li>
+              <li>Implemented CI/CD pipelines and CloudWatch dashboards, logs and alerts, speeding up deployments and shortening production issue detection; wrote Jest tests for every microservice and Lambda.</li>
+              <li>Mentored 2 junior developers, ran code reviews and managed Git workflows; used Jira and Slack for sprint delivery and production issue resolution.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">/03 · projects</p>
+        <h2>Things I've built</h2>
+        <p class="sub">Side projects from my learning journey.</p>
+      </div>
+      <div class="projects">
+        <a class="project card" href="https://pragyavs.github.io/todo/index.html" target="_blank" rel="noopener">
+          <span class="project-icon mono">✓</span>
+          <h3>To-Do List</h3>
+          <p class="muted">A simple task manager for adding and tracking everyday to-dos.</p>
+          <span class="read mono">Live demo ↗</span>
+        </a>
+        <a class="project card" href="https://vehiclepredictions.herokuapp.com/" target="_blank" rel="noopener">
+          <span class="project-icon mono">₹</span>
+          <h3>Vehicle Price Prediction</h3>
+          <p class="muted">Machine-learning app that predicts the price of used cars and bikes.</p>
+          <span class="read mono">Live demo ↗</span>
+        </a>
+        <a class="project card" href="https://github.com/pragyavs/tic-tac-toe-" target="_blank" rel="noopener">
+          <span class="project-icon mono">XO</span>
+          <h3>Tic Tac Toe</h3>
+          <p class="muted">A fun two-player game written in Python.</p>
+          <span class="read mono">Source on GitHub ↗</span>
+        </a>
+        <a class="project card" href="https://pragyavs.github.io/calci" target="_blank" rel="noopener">
+          <span class="project-icon mono">+−</span>
+          <h3>Calculator</h3>
+          <p class="muted">A small calculator built while learning web fundamentals.</p>
+          <span class="read mono">Live demo ↗</span>
+        </a>
+      </div>
+      <p class="blog-more mono"><a href="https://github.com/pragyavs" target="_blank" rel="noopener">More on GitHub ↗</a></p>
+    </section>
+
+    <!-- WRITING -->
+    <section id="writing" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">/04 · writing</p>
+        <h2>Blog</h2>
+        <p class="sub">Notes on backend engineering, AWS and the lessons from running real systems.</p>
+      </div>
+
+      <div class="filters" id="blogFilters" role="group" aria-label="Filter posts by topic"></div>
+      <div class="posts" id="posts"></div>
+      <a class="blog-cta card" id="blogMore" href="https://pragyavs.blogspot.com/" target="_blank" rel="noopener">
+        <div>
+          <h3>Read all my posts on Blogspot</h3>
+          <p class="muted">My writing lives at pragyavs.blogspot.com.</p>
+        </div>
+        <span class="btn btn-primary">Visit blog <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">/05 · toolbox</p>
+        <h2>Tech stack</h2>
+        <p class="sub">Hover a tag to see what it works with.</p>
+      </div>
+      <div class="registry" id="registry"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="grid-2 end">
+        <article class="card">
+          <p class="eyebrow mono">/06 · education</p>
+          <h3>B.E. in Computer Science</h3>
+          <p>AMC Engineering College, Bangalore</p>
+          <p class="muted mono">2017 – 2021</p>
+        </article>
+
+        <article class="card contact-card">
+          <p class="eyebrow mono">/07 · contact</p>
+          <h3>Let's talk.</h3>
+          <p class="muted">Open to backend roles, interesting problems and conversations about writing.</p>
+          <div class="contact-list mono">
+            <a href="mailto:singhpragya989@gmail.com">singhpragya989@gmail.com</a>
+            <a href="tel:+918708622257">+91-8708622257</a>
+            <a id="githubLink2" href="https://github.com/pragyavs" target="_blank" rel="noopener">GitHub ↗</a>
+            <a id="linkedinLink2" href="https://www.linkedin.com/in/pragya-singh-285bb5178/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a id="twitterLink2" href="https://twitter.com/singh__pragya" target="_blank" rel="noopener">Twitter ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono muted">
+    <span>© <span id="year"></span> Pragya Singh</span>
+    <span>Bengaluru, India</span>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

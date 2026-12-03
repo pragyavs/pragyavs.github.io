@@ -4,52 +4,57 @@
   For each post:
     title    – the headline
     summary  – one or two sentences
-    url      – link to the post (Medium, Dev.to, Hashnode, your own page...).
+    url      – link to the post. Right now every post links to the blog home page;
+               paste the direct post URL from Blogspot to link straight to it.
                Leave it "" and the card shows as "Coming soon".
-    date     – "YYYY-MM-DD" (optional)
-    readTime – e.g. "6 min read" (optional)
+    date     – "YYYY-MM-DD"
+    readTime – e.g. "3 min read" (optional)
     tags     – short topic labels, used for the filter buttons
 
-  The first post with a url is shown as the featured post.
-  The entries below are placeholders based on your experience. Replace them with your real articles.
+  The first post with a url is shown as the featured post (keep newest first).
 */
 
+const BLOG_HOME = "https://pragyavs.blogspot.com/";
+
 window.BLOG = {
-  // Optional: link to your full blog (Medium profile, Hashnode, etc.). Defaults to your Blogspot blog.
-  allPostsUrl: "https://pragyavs.blogspot.com/",
+  allPostsUrl: BLOG_HOME,
 
   posts: [
     {
-      title: "Designing DynamoDB partition keys that don't run hot",
-      summary: "How uneven access patterns create hot partitions, and the key design changes that spread load evenly.",
-      url: "",
-      date: "",
+      title: "Bully",
+      summary:
+        "A five-letter word that might seem cool but can hurt others deeply. On why putting people down never makes anyone superior, and how resilience grows from choosing the positive.",
+      url: BLOG_HOME,
+      date: "2024-07-27",
       readTime: "",
-      tags: ["AWS", "DynamoDB"],
+      tags: ["Life", "People"],
     },
     {
-      title: "Event-driven systems with SNS, SQS and Lambda",
-      summary: "Decoupling services with events: what you gain, what you have to handle, and how to monitor it.",
-      url: "",
-      date: "",
+      title: "Random Thoughts",
+      summary:
+        "Sometimes we don't get what we desire because the timing isn't right. We should value what we hold, because nothing is permanent. Even the sun has to set before it rises again.",
+      url: BLOG_HOME,
+      date: "2024-05-04",
       readTime: "",
-      tags: ["AWS", "Architecture"],
+      tags: ["Life", "Reflections"],
     },
     {
-      title: "Keeping subscription data in sync with webhooks",
-      summary: "Lessons from integrating a billing provider: idempotency, ordering and reconciling state.",
-      url: "",
-      date: "",
+      title: "People",
+      summary:
+        "It's hard to understand people. On making true friends, how someone behaves in front of many people versus a few, and not depending on others for your happiness.",
+      url: BLOG_HOME,
+      date: "2023-09-22",
       readTime: "",
-      tags: ["Backend", "Integrations"],
+      tags: ["People", "Reflections"],
     },
     {
-      title: "Writing Jest tests for APIs and Lambdas that actually catch bugs",
-      summary: "A practical approach to unit testing handlers, services and data transformations.",
-      url: "",
-      date: "",
+      title: "😨",
+      summary:
+        "We worry that something bad will push us into bad decisions, but we rarely ask what happens if something good does. On standing up for yourself and facing a situation head-on.",
+      url: BLOG_HOME,
+      date: "2023-09-18",
       readTime: "",
-      tags: ["Testing", "Node.js"],
+      tags: ["Life", "Reflections"],
     },
   ],
 };

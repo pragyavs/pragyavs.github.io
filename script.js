@@ -142,8 +142,24 @@
     });
   });
 
+  /* ---------- Resume download ---------- */
+  // Uses Pragya_Singh_Resume.pdf if it exists next to index.html,
+  // otherwise falls back to the print-ready resume page (Save as PDF).
+  const dl = $("#resumeDownload");
+  fetch(dl.getAttribute("href"), { method: "HEAD" })
+    .then((res) => { if (!res.ok) throw new Error("missing"); })
+    .catch(() => {
+      dl.href = "resume.html?print";
+      dl.target = "_blank";
+      dl.rel = "noopener";
+      dl.removeAttribute("download");
+      const note = $("#resumeNote");
+      note.textContent = "Opens the print dialog. Choose “Save as PDF”.";
+      note.hidden = false;
+    });
+
   /* ---------- Reveal on scroll ---------- */
-  const targets = $$(".section-head, .card, .job, .reg, .about-text, .facts-card, .project, .blog-cta");
+  const targets = $$(".section-head, .card, .job, .reg, .about-text, .facts-card, .project, .blog-cta, .resume-card");
   targets.forEach((el) => el.classList.add("reveal"));
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((en) => {

@@ -211,3 +211,20 @@ a.post:hover { border-color: var(--accent); transform: translateY(-3px); }
 .blog-cta p { margin: 4px 0 0; }
 .socials { flex-wrap: wrap; }
 @media (max-width: 860px) { .projects { grid-template-columns: 1fr; } }
+
+/* RESUME */
+.resume-card { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; margin: 0; }
+.resume-card h3 { font-size: 26px; }
+.resume-info > .muted { margin: 4px 0 0; }
+.resume-points { margin: 18px 0 22px; padding-left: 18px; color: #b6c2d1; font-size: 15px; }
+.resume-points li { margin: 6px 0; }
+.resume-info .hero-actions { margin-top: 0; }
+.resume-info .fineprint { margin-top: 12px; font-style: normal; }
+.resume-preview { background: #f4f6f9; border-radius: 10px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px; transform: rotate(2deg); box-shadow: 0 18px 40px rgba(0,0,0,.45); max-width: 300px; justify-self: center; width: 100%; }
+.rp-line { height: 7px; border-radius: 4px; background: #c9d1dc; }
+.rp-line.short { width: 45%; }
+.rp-line.mid { width: 72%; }
+.rp-title { height: 14px; width: 60%; background: #1b2433; }
+.rp-head { height: 9px; width: 34%; background: #3ddc97; }
+.rp-gap { height: 8px; }
+@media (max-width: 860px) { .resume-card { grid-template-columns: 1fr; } .resume-preview { transform: none; } }

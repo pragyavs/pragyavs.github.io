@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pragya Singh — Resume</title>
+  <style>
+    @page { size: A4; margin: 14mm 15mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #111; font-size: 10.3pt; line-height: 1.38; }
+    h1 { font-size: 22pt; margin: 0; letter-spacing: -0.3px; }
+    .title { font-size: 11.5pt; color: #333; margin: 2px 0 4px; }
+    .contact { font-size: 9.3pt; color: #333; padding-bottom: 8px; border-bottom: 1.5px solid #111; }
+    .contact a { color: #333; text-decoration: none; }
+    h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .08em; margin: 13px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #bbb; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 7px; }
+    .row b { font-size: 10.8pt; }
+    .row span { font-size: 9.5pt; color: #333; white-space: nowrap; }
+    .sub { font-size: 9.5pt; color: #444; margin: 0 0 2px; }
+    ul { margin: 3px 0 0; padding-left: 16px; }
+    li { margin: 2px 0; }
+    p { margin: 3px 0; }
+    .skills p { margin: 2px 0; }
+    li, .row { break-inside: avoid; }
+    .toolbar { display: none; }
+    @media screen {
+      body { background: #e9edf2; }
+      .page { max-width: 210mm; margin: 24px auto 48px; padding: 14mm 15mm; background: #fff; box-shadow: 0 8px 30px rgba(0,0,0,.15); }
+      .toolbar { display: flex; justify-content: center; gap: 12px; align-items: center; padding: 14px; font: 14px -apple-system, Arial, sans-serif; position: sticky; top: 0; background: #0b0e14; color: #e6edf3; }
+      .toolbar button, .toolbar a { background: #3ddc97; color: #05140d; border: 0; border-radius: 8px; padding: 8px 16px; font: 600 14px -apple-system, Arial, sans-serif; cursor: pointer; text-decoration: none; }
+      .toolbar a.ghost { background: transparent; color: #e6edf3; border: 1px solid #33435a; }
+    }
+    @media print { .toolbar { display: none !important; } .page { padding: 0; } }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Choose “Save as PDF” in the print dialog.</span>
+    <button type="button" onclick="window.print()">Download / Print PDF</button>
+    <a class="ghost" href="index.html">← Back to site</a>
+  </div>
+  <div class="page">
+  <h1>Pragya Singh</h1>
+  <div class="title">Backend Software Engineer — Node.js · AWS · Java</div>
+  <div class="contact">
+    Bengaluru, India &nbsp;|&nbsp; singhpragya989@gmail.com &nbsp;|&nbsp; +91-8708622257 &nbsp;|&nbsp;
+    github.com/pragyavs &nbsp;|&nbsp; linkedin.com/in/pragya-singh-285bb5178
+  </div>
+
+  <h2>Summary</h2>
+  <p>Backend Software Engineer with 5 years of experience building high-throughput REST APIs and event-driven microservices on AWS, currently serving millions of users at Cricbuzz. Cut live-score API latency by 30% and news query time by 25%, reduced AWS cost by 20%, and redesigned DynamoDB partition keys for a table handling millions of operations. Strong in data modeling (SQL and NoSQL), distributed systems, billing workflows, testing with Jest, and mentoring engineers.</p>
+
+  <h2>Work Experience</h2>
+  <div class="row"><b>Cricbuzz</b><span>Feb 2025 – Present</span></div>
+  <p class="sub">Software Engineer · Bengaluru, India</p>
+  <ul>
+    <li>Redesigned the live-score retrieval and transformation pipeline for multi-format cricket matches, cutting API response time by 30% during peak match traffic and lowering load on the primary database.</li>
+    <li>Wrote and optimized MySQL queries that retrieve live and historical match data for the score APIs; built reusable scoring utilities that removed duplicate logic across match-type handlers.</li>
+    <li>Designed REST APIs for cricket news with optimized query patterns, reducing average query time by 25% and standardizing raw CMS data into a frontend-ready schema used across multiple client surfaces.</li>
+    <li>Built the end-to-end Zoho Billing integration (plans, checkout, upgrades, cancellations, webhooks, location-based pricing, coupons), storing subscription data in MySQL and keeping it in sync with Zoho via webhooks.</li>
+    <li>Integrated Adobe Pass MVPD authentication for entitlement-based access to premium content, with login/logout lifecycle and secure token and session management.</li>
+    <li>Built commentary-page shortcut management (database-backed edit/delete) with a session-scoped client-side override for live commentators.</li>
+    <li>Wrote Jest unit tests for all APIs and services I built; tracked work in Jira sprints and coordinated releases and production issues on Slack.</li>
+  </ul>
+
+  <div class="row"><b>Quinnox</b><span>Aug 2021 – Jan 2025</span></div>
+  <p class="sub">Consultant – Backend Developer · Client: Waste Management (WM)</p>
+  <ul>
+    <li>Designed and developed Node.js microservices on AWS for Waste Management (WM) using event-driven architecture (SNS, SQS, Lambda, CloudWatch), improving decoupling, scalability, fault tolerance, and asynchronous processing reliability.</li>
+    <li>Redesigned DynamoDB data model and partition keys for a table handling millions of read/write operations, eliminating hot partitions.</li>
+    <li>Reduced AWS infrastructure cost by 20% through workload-based EC2 Auto Scaling while maintaining availability during peak traffic.</li>
+    <li>Built secure image-upload APIs with S3 pre-signed URLs for direct client uploads, reducing backend compute overhead and improving upload performance.</li>
+    <li>Built data transformation pipelines that validate structured and semi-structured data before persistence, improving consistency across downstream systems.</li>
+    <li>Implemented CI/CD pipelines and CloudWatch dashboards, logs, and alerts, speeding up deployments and shortening production issue detection; wrote Jest unit tests for every microservice and Lambda.</li>
+    <li>Mentored 2 junior developers, conducted code reviews, managed Git workflows, and used Jira and Slack for sprint delivery and production issue resolution.</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Languages:</b> JavaScript, TypeScript, Java, SQL</p>
+    <p><b>Backend:</b> Node.js, REST APIs, Microservices, Event-Driven Architecture, Distributed Systems, System Design</p>
+    <p><b>AWS:</b> Lambda, API Gateway, EC2, S3, DynamoDB, SQS, SNS, CloudWatch, VPC</p>
+    <p><b>Databases:</b> MySQL (subscription and match data), DynamoDB, Cassandra</p>
+    <p><b>Integrations:</b> Zoho Billing, Adobe Pass (MVPD), Webhooks</p>
+    <p><b>Testing &amp; Tools:</b> Jest, Git, CI/CD, Jira, Slack</p>
+  </div>
+
+  <h2>Education</h2>
+  <div class="row"><b>Bachelor of Engineering (B.E.) in Computer Science</b><span>2017 – 2021</span></div>
+  <p class="sub">AMC Engineering College, Bangalore</p>
+  </div>
+  <script>
+    if (new URLSearchParams(location.search).has("print")) window.addEventListener("load", () => setTimeout(() => window.print(), 300));
+  </script>
+</body>
+</html>
